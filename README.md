@@ -21,6 +21,8 @@ There is no archive for Alpine, macOS or Windows.
    pie install taciclei/symfony-rust:0.2.0
    ```
 
+   PIE asks for your password if it needs more rights. In a script without a terminal, run each `pie` command with `sudo`.
+
 2. Check that PHP loads it, then restart PHP-FPM or FrankenPHP:
 
    ```sh

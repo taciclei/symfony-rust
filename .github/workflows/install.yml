@@ -36,8 +36,8 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
         run: |
-          php pie.phar repository:add vcs https://github.com/taciclei/symfony-rust
-          php pie.phar install --no-interaction "taciclei/symfony-rust:$VERSION"
+          sudo php pie.phar repository:add vcs https://github.com/taciclei/symfony-rust
+          sudo php pie.phar install --no-interaction "taciclei/symfony-rust:$VERSION"
       - name: Check that PHP loads it
         env:
           THREADS: ${{ matrix.threads }}
@@ -51,5 +51,5 @@ jobs:
           '
       - name: Remove it
         run: |
-          php pie.phar uninstall --no-interaction taciclei/symfony-rust
+          sudo php pie.phar uninstall --no-interaction taciclei/symfony-rust
           php -r 'exit(extension_loaded("symfony_rust") ? 1 : 0);'

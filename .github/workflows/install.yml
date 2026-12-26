@@ -34,10 +34,11 @@ jobs:
           echo "16e87b4e3870dc3045690afaf0b6833dab4af23b418cebd121aedb96ffe1946d  pie.phar" | sha256sum --check
       - name: Install the extension as the guide explains
         env:
+          COMPOSER_AUTH: '{"github-oauth": {"github.com": "${{ github.token }}"}}'
           VERSION: ${{ inputs.version }}
         run: |
           sudo php pie.phar repository:add vcs https://github.com/taciclei/symfony-rust
-          sudo php pie.phar install --no-interaction "taciclei/symfony-rust:$VERSION"
+          sudo --preserve-env=COMPOSER_AUTH php pie.phar install --no-interaction "taciclei/symfony-rust:$VERSION"
       - name: Check that PHP loads it
         env:
           THREADS: ${{ matrix.threads }}

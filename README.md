@@ -23,6 +23,8 @@ There is no archive for Alpine, macOS or Windows.
 
    PIE asks for your password if it needs more rights. In a script without a terminal, run each `pie` command with `sudo`.
 
+   GitHub allows 60 anonymous API calls per hour for each address, which shared CI machines often exceed. The [test of this repository](.github/workflows/install.yml) shows how to give PIE a token with `COMPOSER_AUTH`.
+
 2. Check that PHP loads it, then restart PHP-FPM or FrankenPHP:
 
    ```sh

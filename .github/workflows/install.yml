@@ -45,7 +45,7 @@ jobs:
         run: |
           php --ri symfony_rust
           php -r '
-              $ok = PHP_ZTS === (int) ("zts" === getenv("THREADS")) && defined("SYMFONY_RUST_ABI_1") && getenv("VERSION") === phpversion("symfony_rust");
+              $ok = (bool) PHP_ZTS === ("zts" === getenv("THREADS")) && defined("SYMFONY_RUST_ABI_1") && getenv("VERSION") === phpversion("symfony_rust");
               echo PHP_VERSION, " ", php_uname("m"), " ", phpversion("symfony_rust"), PHP_EOL;
               exit($ok ? 0 : 1);
           '

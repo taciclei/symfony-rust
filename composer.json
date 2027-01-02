@@ -3,7 +3,7 @@
     "type": "php-ext",
     "description": "Experimental Rust extension that runs parts of Symfony components, for the packages of taciclei/symfony",
     "license": "MIT",
-    "homepage": "https://github.com/taciclei/symfony/tree/rust-v0.2.0/rust",
+    "homepage": "https://github.com/taciclei/symfony/tree/rust-v0.3.0/rust",
     "require": {
         "php": "~8.5.0"
     },

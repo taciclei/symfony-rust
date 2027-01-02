@@ -1,6 +1,6 @@
 # Symfony Rust for PIE
 
-This repository lets [PIE](https://github.com/php/pie) install the experimental `symfony_rust` extension. It only contains the package description. The [source code](https://github.com/taciclei/symfony/tree/rust-v0.2.0/rust) is in `taciclei/symfony`, a personal fork that is not a release of the Symfony project.
+This repository lets [PIE](https://github.com/php/pie) install the experimental `symfony_rust` extension. It only contains the package description. The [source code](https://github.com/taciclei/symfony/tree/rust-v0.3.0/rust) is in `taciclei/symfony`, a personal fork that is not a release of the Symfony project.
 
 **The extension does nothing with the official Symfony packages.** An application must also use the Symfony packages of the same version from that fork.
 
@@ -18,7 +18,7 @@ There is no archive for Alpine, macOS or Windows.
 
    ```sh
    pie repository:add vcs https://github.com/taciclei/symfony-rust
-   pie install taciclei/symfony-rust:0.2.0
+   pie install taciclei/symfony-rust:0.3.0
    ```
 
    PIE asks for your password if it needs more rights. In a script without a terminal, run each `pie` command with `sudo`.
@@ -31,7 +31,7 @@ There is no archive for Alpine, macOS or Windows.
    php --ri symfony_rust
    ```
 
-3. Install the [Symfony packages](https://github.com/taciclei/symfony/blob/rust-v0.2.0/rust/PACKAGE.md#symfony-packages) of the tag `rust-v0.2.0` in the application.
+3. Install the [Symfony packages](https://github.com/taciclei/symfony/blob/rust-v0.3.0/rust/PACKAGE.md#symfony-packages) of the tag `rust-v0.3.0` in the application.
 
 Upgrade the extension and the Symfony packages together.
 
@@ -45,6 +45,6 @@ Symfony then uses its PHP code.
 
 ## Gains and limits
 
-The [performance report](https://github.com/taciclei/symfony/blob/rust-v0.2.0/rust/PERFORMANCE.md) lists all measurements, including the slower cases. The [release notes](https://github.com/taciclei/symfony/releases/tag/rust-v0.2.0) give the main limits. An error in the extension can stop the PHP process.
+The [performance report](https://github.com/taciclei/symfony/blob/rust-v0.3.0/rust/PERFORMANCE.md) lists all measurements, including the slower cases. The [release notes](https://github.com/taciclei/symfony/releases/tag/rust-v0.3.0) give the main limits. An error in the extension can stop the PHP process.
 
 The archives of each release are identical to those of `taciclei/symfony`.
